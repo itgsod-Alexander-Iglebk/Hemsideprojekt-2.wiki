@@ -1,3 +1,5 @@
+
+***
 # Planering
 ## Kundbeskrivning 
 Skolan heter Internationella Strikta Skolan och inriktar sig på att få elever de bästa betygen som möjligt med hjälp av läxhjälp och de bästa lärarna i landet. Det kostar däremot att få gå i skolan med en terminsavgift. Det finns 4 årsklasser från sexan till nian. Skolan är privat och därför är väldigt strikt och dyrt att komma in i men skolan vill elevernas bästa. Skolan rymmer upp till 1050 elever men fortfarande är det väldigt mycket kö till att komma in. Skolan vill helst ha naturbegåvade elever ska söka dit.
@@ -11,6 +13,7 @@ Det man vill nå med hemsidan är att man ska ha tillgång till **följande**:
 + Kontakt
 + Schema
 + Om oss
+
 **Omdömen** ska både lärare respektive elev ha tillgång till och med hjälp av det ska man kunna se vilka betyg man har fått och hur man får de specifika betygen på ett visst moment.
 
 **Betyg** ska både lärare och respektive elev samt lärare ha tillgång till så att man blir informerad om hur det går för eleven i skolan och även kommentarer från läraren om vad man kan förbättra.
