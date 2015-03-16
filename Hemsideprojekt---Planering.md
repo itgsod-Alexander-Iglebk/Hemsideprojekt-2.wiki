@@ -14,6 +14,7 @@ Det man vill nå med hemsidan är att man ska ha tillgång till **följande**:
 + Schema
 + Om oss
 
+
 **Omdömen** ska både lärare respektive elev ha tillgång till och med hjälp av det ska man kunna se vilka betyg man har fått och hur man får de specifika betygen på ett visst moment.
 
 **Betyg** ska både lärare och respektive elev samt lärare ha tillgång till så att man blir informerad om hur det går för eleven i skolan och även kommentarer från läraren om vad man kan förbättra.
